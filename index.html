@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Italia CarMarket - Preview</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="menu-button" aria-label="Deschide meniul">
+        <span></span>
+        <span></span>
+      </button>
+      <a class="brand" href="#top" aria-label="Auto Italia CarMarket">
+        <span class="brand-mark">AI</span>
+        <span>
+          <strong>Auto Italia</strong>
+          <em>CarMarket</em>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navigatie principala">
+        <a href="#stoc">Stoc</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#detaliu">Exemplu anunt</a>
+        <a href="#locatie">Showroom</a>
+      </nav>
+      <div class="top-actions">
+        <a href="tel:0219600" class="text-link">021 9600</a>
+        <a href="#contact" class="button small">Cere oferta</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" role="img" aria-label="Showroom premium cu automobil rulat"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Auto rulate premium, verificate de Auto Italia</p>
+          <h1>Masini rulate alese cu grija. Cumparare sigura, fara surprize.</h1>
+          <p class="hero-copy">
+            O selectie premium de automobile disponibile imediat, cu istoric verificat,
+            consultanta dedicata, finantare si servicii post-vanzare.
+          </p>
+          <div class="hero-actions">
+            <a href="#stoc" class="button primary">Vezi stocul disponibil</a>
+            <a href="#contact" class="button ghost">Vreau consultanta</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Beneficii rapide">
+          <span>Istoric verificat</span>
+          <span>Finantare rapida</span>
+          <span>Garantie si buy-back</span>
+        </aside>
+      </section>
+
+      <section class="trust-strip" id="servicii" aria-label="Servicii incluse">
+        <article>
+          <strong>12 luni</strong>
+          <span>garantie disponibila</span>
+        </article>
+        <article>
+          <strong>Video</strong>
+          <span>prezentare la distanta</span>
+        </article>
+        <article>
+          <strong>Trade-in</strong>
+          <span>evaluare masina actuala</span>
+        </article>
+        <article>
+          <strong>Livrare</strong>
+          <span>in tara, la cerere</span>
+        </article>
+      </section>
+
+      <section class="inventory-section" id="stoc">
+        <div class="section-heading">
+          <p class="eyebrow">Cauta masina potrivita</p>
+          <h2>Stoc premium disponibil</h2>
+          <p>
+            Filtrare rapida inspirata din platformele mari de auto rulate, dar
+            prezentata mai curat si mai usor de parcurs.
+          </p>
+        </div>
+
+        <div class="inventory-layout">
+          <aside class="filters" aria-label="Filtre auto rulate">
+            <div class="filter-head">
+              <strong>Filtre</strong>
+              <button>Reseteaza</button>
+            </div>
+            <label>
+              Marca
+              <select>
+                <option>Toate marcile</option>
+                <option>Alfa Romeo</option>
+                <option>Jeep</option>
+                <option>Maserati</option>
+                <option>Fiat</option>
+              </select>
+            </label>
+            <label>
+              Buget
+              <select>
+                <option>Orice buget</option>
+                <option>Sub 20.000 EUR</option>
+                <option>20.000 - 40.000 EUR</option>
+                <option>40.000+ EUR</option>
+              </select>
+            </label>
+            <label>
+              Caroserie
+              <select>
+                <option>Orice caroserie</option>
+                <option>SUV</option>
+                <option>Sedan</option>
+                <option>Hatchback</option>
+                <option>Utilitara</option>
+              </select>
+            </label>
+            <label>
+              Combustibil
+              <select>
+                <option>Toate</option>
+                <option>Benzina</option>
+                <option>Diesel</option>
+                <option>Hybrid</option>
+                <option>Electric</option>
+              </select>
+            </label>
+            <label>
+              Kilometraj maxim
+              <select>
+                <option>Orice rulaj</option>
+                <option>Sub 30.000 km</option>
+                <option>Sub 75.000 km</option>
+                <option>Sub 125.000 km</option>
+              </select>
+            </label>
+            <label>
+              Locație
+              <select>
+                <option>Toate locatiile</option>
+                <option>Bucuresti - Militari</option>
+                <option>Bucuresti - Colentina</option>
+                <option>Brasov</option>
+              </select>
+            </label>
+            <div class="filter-toggles">
+              <button class="active">Disponibile</button>
+              <button>TVA deductibil</button>
+              <button>Garantie</button>
+            </div>
+          </aside>
+
+          <div class="inventory">
+            <div class="inventory-toolbar">
+              <span><strong>36</strong> masini selectate</span>
+              <select aria-label="Sortare">
+                <option>Cele mai relevante</option>
+                <option>Cele mai recente</option>
+                <option>Pret crescator</option>
+                <option>Km crescator</option>
+              </select>
+            </div>
+
+            <div class="car-grid">
+              <article class="car-card featured">
+                <div class="car-photo maserati"></div>
+                <div class="badges">
+                  <span>Premium selection</span>
+                  <span>TVA deductibil</span>
+                </div>
+                <h3>Maserati Grecale GT</h3>
+                <p class="price">64.900 EUR</p>
+                <ul>
+                  <li>2023</li>
+                  <li>18.400 km</li>
+                  <li>Benzina</li>
+                </ul>
+                <div class="card-actions">
+                  <a href="#detaliu">Vezi detalii</a>
+                  <button>Compara</button>
+                </div>
+              </article>
+
+              <article class="car-card">
+                <div class="car-photo alfa"></div>
+                <div class="badges"><span>Istoric verificat</span></div>
+                <h3>Alfa Romeo Tonale PHEV</h3>
+                <p class="price">36.700 EUR</p>
+                <ul>
+                  <li>2024</li>
+                  <li>12.900 km</li>
+                  <li>Hybrid</li>
+                </ul>
+                <div class="card-actions">
+                  <a href="#detaliu">Vezi detalii</a>
+                  <button>Compara</button>
+                </div>
+              </article>
+
+              <article class="car-card">
+                <div class="car-photo jeep"></div>
+                <div class="badges"><span>Rezervabil online</span></div>
+                <h3>Jeep Compass 4xe</h3>
+                <p class="price">29.850 EUR</p>
+                <ul>
+                  <li>2022</li>
+                  <li>34.100 km</li>
+                  <li>Plug-in hybrid</li>
+                </ul>
+                <div class="card-actions">
+                  <a href="#detaliu">Vezi detalii</a>
+                  <button>Compara</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-section" id="detaliu">
+        <div class="detail-gallery">
+          <div class="main-car-image"></div>
+          <div class="thumb-row">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+        <article class="detail-card">
+          <p class="eyebrow">Exemplu pagina anunt</p>
+          <h2>Maserati Grecale GT</h2>
+          <p class="detail-price">64.900 EUR</p>
+          <p class="tax">TVA inclus deductibil</p>
+          <div class="detail-actions">
+            <a href="#contact" class="button primary">Cere oferta</a>
+            <button class="button ghost dark">Distribuie</button>
+          </div>
+          <dl class="spec-grid">
+            <div><dt>An</dt><dd>2023</dd></div>
+            <div><dt>Kilometraj</dt><dd>18.400 km</dd></div>
+            <div><dt>Combustibil</dt><dd>Benzina</dd></div>
+            <div><dt>Transmisie</dt><dd>Automata</dd></div>
+            <div><dt>Putere</dt><dd>300 CP</dd></div>
+            <div><dt>Tractiune</dt><dd>Integrala</dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <section class="equipment-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">Dotari si descriere</p>
+          <h2>Echipare organizata, usor de citit</h2>
+        </div>
+        <div class="equipment-layout">
+          <article class="description">
+            <h3>Descriere</h3>
+            <p>
+              Automobil verificat in reteaua Auto Italia, cu istoric transparent
+              si inspectie tehnica inainte de livrare. Disponibil pentru
+              prezentare video, test drive si finantare personalizata.
+            </p>
+          </article>
+          <div class="equipment-list">
+            <article>
+              <h3>Confort</h3>
+              <ul>
+                <li>Scaune incalzite</li>
+                <li>Climatizare automata</li>
+                <li>Keyless entry</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Siguranta</h3>
+              <ul>
+                <li>Adaptive cruise control</li>
+                <li>Asistenta franare</li>
+                <li>Camera 360</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Tehnologie</h3>
+              <ul>
+                <li>Navigatie premium</li>
+                <li>Apple CarPlay</li>
+                <li>Sistem audio avansat</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="location-section" id="locatie">
+        <article>
+          <p class="eyebrow">Locatie showroom</p>
+          <h2>Auto Italia CarMarket Bucuresti</h2>
+          <p>Bd. Timisoara 117-137, Sector 6, Bucuresti</p>
+          <dl>
+            <div><dt>Program</dt><dd>Luni - Vineri / 09:00 - 18:00</dd></div>
+            <div><dt>Telefon</dt><dd>021 9600</dd></div>
+            <div><dt>Email</dt><dd>vanzari@autoitalia.ro</dd></div>
+          </dl>
+          <a href="#contact" class="button primary">Contacteaza showroom</a>
+        </article>
+        <div class="map-card">
+          <span>Bucuresti</span>
+          <strong>Showroom + parc auto</strong>
+        </div>
+      </section>
+
+      <section class="recommended-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">Recomandari</p>
+          <h2>Masini similare</h2>
+        </div>
+        <div class="recommended-list">
+          <article><strong>Alfa Romeo Stelvio</strong><span>42.900 EUR</span></article>
+          <article><strong>Jeep Grand Cherokee</strong><span>58.400 EUR</span></article>
+          <article><strong>Maserati Levante</strong><span>71.200 EUR</span></article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Conversie rapida</p>
+          <h2>Vrei sa fii contactat pentru aceasta masina?</h2>
+        </div>
+        <form>
+          <input type="text" placeholder="Nume si prenume" />
+          <input type="tel" placeholder="Telefon" />
+          <select>
+            <option>Sunt interesat de o masina rulata</option>
+            <option>Vreau finantare</option>
+            <option>Vreau buy-back</option>
+          </select>
+          <button type="button">Trimite solicitarea</button>
+        </form>
+      </section>
+    </main>
+
+    <div class="floating-actions" aria-label="Actiuni rapide">
+      <a href="tel:0219600">Suna</a>
+      <a href="#contact">Cere oferta</a>
+      <button>Compara 0</button>
+    </div>
+  </body>
+</html>
